@@ -1,0 +1,19 @@
+{
+  "name": "mini-ai-interview-screener",
+  "version": "1.0.0",
+  "description": "Mini AI Interview Screener backend (Express) — Ollama/local evaluator by default",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0"
+  }
+}
